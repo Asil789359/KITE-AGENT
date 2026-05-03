@@ -1,0 +1,19 @@
+# Copy to .env or config.yaml and fill your creds
+
+brokers:
+  zerodha:
+    api_key: YOUR_ZERODHA_API_KEY
+    api_secret: YOUR_ZERODHA_API_SECRET
+    request_token: ''  # From login flow
+  angelone:
+    api_key: YOUR_ANGEL_CLIENT_CODE
+    password: YOUR_PASSWORD
+    totem: YOUR_TOTP_SECRET  # For login
+    jwt_token: ''
+  groww:
+    access_token: YOUR_GROWW_ACCESS_TOKEN  # From Groww login flow
+    # Note: Groww API unofficial, check docs
+
+trading:
+  mode: paper  # or live
+  default_qty: 1

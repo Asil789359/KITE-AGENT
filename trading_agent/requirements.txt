@@ -1,0 +1,9 @@
+kiteconnect==5.2.0
+smartapi-python>=1.0
+pyotp==1.1.0
+requests==2.32.3
+pyyaml==6.0.2
+pandas==2.2.2
+python-dotenv==1.0.1
+click==8.1.7
+websockets==12.0
